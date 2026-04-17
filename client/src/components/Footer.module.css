@@ -1,0 +1,23 @@
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 24px;
+  background: rgba(11, 16, 32, 0.6);
+}
+
+.inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: var(--text-dim);
+  font-size: 0.9rem;
+}
+
+.inner p {
+  margin: 0;
+}
+
+.muted {
+  opacity: 0.8;
+}
